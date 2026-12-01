@@ -1,0 +1,21 @@
+{
+  "name": "core-domain",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/core/domain/src",
+  "prefix": "aoc",
+  "projectType": "library",
+  "tags": ["scope:core", "type:domain"],
+  "targets": {
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    },
+    "test": {
+      "executor": "@nx/angular:unit-test",
+      "options": {
+        "buildTarget": "aoc:build:development",
+        "tsConfig": "libs/core/domain/tsconfig.spec.json",
+        "watch": false
+      }
+    }
+  }
+}

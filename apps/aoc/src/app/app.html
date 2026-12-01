@@ -1,0 +1,13 @@
+<header>
+  <h1>Advent of Code 2026</h1>
+  <nav>
+    @for (puzzle of puzzles; track puzzle.day) {
+      <a [routerLink]="['/day', puzzle.day]" routerLinkActive="active">
+        {{ puzzle.day }}
+      </a>
+    }
+  </nav>
+</header>
+<main>
+  <router-outlet />
+</main>

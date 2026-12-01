@@ -1,0 +1,21 @@
+{
+  "name": "adapters",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/core/adapters/src",
+  "prefix": "aoc",
+  "projectType": "library",
+  "tags": ["scope:core", "type:adapters"],
+  "targets": {
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    },
+    "test": {
+      "executor": "@nx/angular:unit-test",
+      "options": {
+        "buildTarget": "aoc:build:development",
+        "tsConfig": "libs/core/adapters/tsconfig.spec.json",
+        "watch": false
+      }
+    }
+  }
+}

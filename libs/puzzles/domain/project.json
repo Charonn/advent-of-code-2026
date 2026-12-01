@@ -1,0 +1,21 @@
+{
+  "name": "puzzles-domain",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/puzzles/domain/src",
+  "prefix": "aoc",
+  "projectType": "library",
+  "tags": ["feature:puzzles", "type:domain"],
+  "targets": {
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    },
+    "test": {
+      "executor": "@nx/angular:unit-test",
+      "options": {
+        "buildTarget": "aoc:build:development",
+        "tsConfig": "libs/puzzles/domain/tsconfig.spec.json",
+        "watch": false
+      }
+    }
+  }
+}

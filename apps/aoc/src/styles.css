@@ -1,0 +1,17 @@
+:root {
+  --aoc-bg: #0f0f23;
+  --aoc-panel: #10101a;
+  --aoc-text: #cccccc;
+  --aoc-muted: #999999;
+  --aoc-border: #333340;
+  --aoc-green: #00cc00;
+  --aoc-gold: #ffff66;
+
+  background: var(--aoc-bg);
+  color: var(--aoc-text);
+  font-family: 'Source Code Pro', monospace;
+}
+
+body {
+  margin: 0;
+}

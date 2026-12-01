@@ -1,0 +1,21 @@
+{
+  "name": "puzzles-wired",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/puzzles/wired/src",
+  "prefix": "aoc",
+  "projectType": "library",
+  "tags": ["feature:puzzles", "type:wired"],
+  "targets": {
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    },
+    "test": {
+      "executor": "@nx/angular:unit-test",
+      "options": {
+        "buildTarget": "aoc:build:development",
+        "tsConfig": "libs/puzzles/wired/tsconfig.spec.json",
+        "watch": false
+      }
+    }
+  }
+}

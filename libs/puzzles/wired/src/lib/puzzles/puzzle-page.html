@@ -1,0 +1,41 @@
+@if (puzzle(); as puzzle) {
+  <h2>
+    <a
+      [href]="'https://adventofcode.com/2026/day/' + puzzle.day"
+      target="_blank"
+    >
+      Day {{ puzzle.day }}: {{ puzzle.title }}
+    </a>
+  </h2>
+
+  <label for="puzzle-input">Input</label>
+  @if (loadedInput.error()) {
+    <p class="hint">
+      No input file found. Save it as
+      <code
+        >apps/aoc/public/inputs/day{{
+          day().toString().padStart(2, '0')
+        }}.txt</code
+      >
+      or paste it here.
+    </p>
+  }
+  <textarea id="puzzle-input" rows="10" [(ngModel)]="input"></textarea>
+
+  <button type="button" (click)="run()">Solve</button>
+
+  <div class="answers">
+    @for (result of results(); track result.part) {
+      <aoc-answer-card
+        [part]="result.part"
+        [answer]="result.answer"
+        [durationMs]="result.durationMs"
+      />
+    }
+  </div>
+} @else {
+  <p>
+    Day {{ day() }} has no solver yet. Run <code>pnpm new-day {{ day() }}</code
+    >.
+  </p>
+}

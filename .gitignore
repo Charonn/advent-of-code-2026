@@ -1,0 +1,27 @@
+# compiled output
+dist
+tmp
+out-tsc
+
+# dependencies
+node_modules
+
+# Nx and Angular caches
+.nx/cache
+.nx/workspace-data
+.angular
+
+# test output
+/coverage
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+/.idea/*
+/*.iml
+
+# Puzzle inputs: the Advent of Code author asks you not to publish them.
+apps/aoc/public/inputs/*.txt
+
+# System files
+.DS_Store

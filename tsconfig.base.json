@@ -1,0 +1,33 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "bundler",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2022",
+    "module": "esnext",
+    "lib": ["es2023", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "strict": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noUncheckedIndexedAccess": true,
+    "paths": {
+      "ports": ["./libs/core/ports/src/index.ts"],
+      "core/domain": ["./libs/core/domain/src/index.ts"],
+      "adapters": ["./libs/core/adapters/src/index.ts"],
+      "ui": ["./libs/core/ui/src/index.ts"],
+      "puzzles/domain": ["./libs/puzzles/domain/src/index.ts"],
+      "puzzles/wired": ["./libs/puzzles/wired/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
