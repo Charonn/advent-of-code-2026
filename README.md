@@ -20,28 +20,13 @@ An Angular app for solving [Advent of Code 2026](https://adventofcode.com/2026).
    ```
 
 4. Paste your puzzle input into `apps/aoc/public/inputs/day01.txt`. Git ignores the input files, because the Advent of Code author asks you not to publish them.
-5. Run `pnpm start`, open <http://localhost:4200/day/1> and select **Solve**. You can also edit the input in the text box, for example to try the example.
+5. Run `pnpm start`, open <http://localhost:4200>, pick the day and select **Solve**. You can also edit the input in the text box, for example to try the example.
 
 Before you commit, run `pnpm verify` (lint, tests and Prettier).
 
 ## Debugging in Neovim
 
-You can step through a solver with LazyVim's debugger (nvim-dap). The spec runs paused, and Neovim attaches to it on port 9229 using `.vscode/launch.json`.
-
-1. Set a breakpoint in the solver with `<leader>db`.
-2. In a terminal, start the spec paused:
-
-   ```sh
-   pnpm test:debug puzzles-domain --include='**/day-01.spec.ts'
-   ```
-
-   Wait for `Debugger listening on ws://127.0.0.1:9229/…`.
-
-3. In Neovim, press `<leader>dc` and pick **Attach to tests (pnpm test:debug)**.
-4. The debugger first stops at line 1 of a file, where the test run pauses on start. Press `<leader>dc` again to run to your breakpoint.
-5. Step with `<leader>dO` (over), `<leader>di` (into) and `<leader>do` (out). Toggle the variables panel with `<leader>du`. Stop with `<leader>dt`.
-
-The debugger only stops in tests that run, so remove `.skip` first.
+You can step through a solver with LazyVim's debugger. See [Debugging a solver in Neovim](docs/debugging.md).
 
 ## Structure
 

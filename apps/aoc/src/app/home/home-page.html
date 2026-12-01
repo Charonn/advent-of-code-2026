@@ -1,0 +1,10 @@
+<ol>
+  @for (entry of days; track entry.day) {
+    <li>
+      <a [routerLink]="['/day', entry.day]" [class.started]="entry.title">
+        <span class="day">Day {{ entry.day }}</span>
+        <span class="title">{{ entry.title ?? 'not started' }}</span>
+      </a>
+    </li>
+  }
+</ol>

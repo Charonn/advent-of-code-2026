@@ -1,8 +1,22 @@
-import { PUZZLES } from 'puzzles/domain';
-import { latestDay } from './app.routes';
+import { TestBed } from '@angular/core/testing';
+import { provideRouter, Router } from '@angular/router';
+import { RouterTestingHarness } from '@angular/router/testing';
+import { appRoutes } from './app.routes';
 
-describe('latestDay', () => {
-  it('is the last scaffolded day, or day 1', () => {
-    expect(latestDay()).toBe(PUZZLES.at(-1)?.day ?? 1);
+describe('appRoutes', () => {
+  beforeEach(() =>
+    TestBed.configureTestingModule({ providers: [provideRouter(appRoutes)] }),
+  );
+
+  it('opens the home page at the root', async () => {
+    const harness = await RouterTestingHarness.create('/');
+
+    expect(harness.routeNativeElement?.querySelectorAll('a')).toHaveLength(25);
+  });
+
+  it('sends unknown paths to the home page', async () => {
+    await RouterTestingHarness.create('/nope');
+
+    expect(TestBed.inject(Router).url).toBe('/');
   });
 });

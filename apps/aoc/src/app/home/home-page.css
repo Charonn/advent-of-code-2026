@@ -1,0 +1,31 @@
+ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  border: 1px solid var(--aoc-border);
+  background: var(--aoc-panel);
+  padding: 0.75rem;
+  color: var(--aoc-muted);
+  text-decoration: none;
+}
+
+a:hover {
+  border-color: var(--aoc-green);
+}
+
+a.started .day {
+  color: var(--aoc-gold);
+}
+
+a.started .title {
+  color: var(--aoc-text);
+}
