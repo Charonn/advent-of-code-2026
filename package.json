@@ -16,6 +16,8 @@
     "test": "nx run-many -t test",
     "//test:puzzles": "Only the puzzle solvers. Add --include='**/day-01.spec.ts' for one day",
     "test:puzzles": "nx run puzzles-domain:test",
+    "//test:debug": "Run tests paused for a debugger on port 9229. Pass the project: pnpm test:debug puzzles-domain --include='**/day-01.spec.ts'",
+    "test:debug": "nx run-many -t test --debug --skip-nx-cache --outputStyle=stream -p",
     "//lint": "Lint every project, including the module-boundary rules",
     "lint": "nx run-many -t lint",
     "format:check": "prettier --check \"{apps,libs,scripts}/**/*.{ts,mjs,html,css,scss,json}\"",

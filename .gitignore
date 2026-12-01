@@ -17,6 +17,7 @@ node_modules
 # IDE
 .vscode/*
 !.vscode/extensions.json
+!.vscode/launch.json
 /.idea/*
 /*.iml
 
